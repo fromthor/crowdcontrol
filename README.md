@@ -6,22 +6,24 @@
   <strong>Crowd Control</strong>
 </p>
 
+<p align="center">
+  <a href="https://fromthor.com"><i>From Thor</i></a>
+</p>
+
+<br>
 <br>
 
 <p align="center">
   World of Warcraft addon to automatically change graphics in crowded areas.
 </p>
 
-<p align="center">
-  <i>World of Warcraft: Forever & World of Warcraft: Midnight</i>
-</p>
-
 <br>
 
 <p align="center">
-  <a href="https://github.com/hejathor/crowdcontrol/releases/latest/download/CrowdControl.zip">Download</a>
+  <a href="https://github.com/fromthor/crowdcontrol/releases/latest/download/CrowdControl.zip">Download</a>
 </p>
 
+<br>
 <br>
 
 <p align="center">
